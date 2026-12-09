@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кабинет фитнес-тренера</title>
+  <meta name="claude:search" content="Сайт онлайн-тренера с личными кабинетами клиента и тренера. Клиент видит оплаченные разделы — тренировки с планом по дням, техникой и анимацией упражнений, питание, прогресс — и загружает видео своего подхода, под которым идёт переписка с тренером. Тренер пишет планы, добавляет видео, проверяет подходы и открывает доступ к разделам. Яркий интерфейс в цветах спортивных блинов, демо-режим с переключением ролей.">
+  <meta name="description" content="Личный кабинет клиента онлайн-тренера: тренировки, питание, прогресс и обратная связь по видео.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="app">
+    <div class="boot">Загружаем кабинет…</div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <noscript>Для работы кабинета нужен включённый JavaScript.</noscript>
+
+  <!-- Порядок важен: каждый файл добавляет свой модуль в window.FC -->
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/demo-data.js"></script>
+  <script src="assets/js/media-store.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/exercise-anim.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/views-client.js"></script>
+  <script src="assets/js/views-coach.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
